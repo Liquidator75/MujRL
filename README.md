@@ -1,4 +1,4 @@
-# RL-Mujoco-Projects
+# MujRL
 A comprehensive framework for training and testing reinforcement learning agents on various MuJoCo environments using TD3 and SAC algorithms.
 
 <p align="center">
